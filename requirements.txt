@@ -9,3 +9,6 @@ requests
 Pillow
 moviepy
 gallery-dl
+
+# Spotify integration (optional — needed for --spotify flag)
+spotipy
