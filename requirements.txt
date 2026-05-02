@@ -1,4 +1,11 @@
+# Existing AI-Shorts-Creator dependencies
 pytube
 opencv-python
 openai
 youtube-transcript-api
+
+# Pinterest Downloader & Editor
+requests
+Pillow
+moviepy
+gallery-dl
